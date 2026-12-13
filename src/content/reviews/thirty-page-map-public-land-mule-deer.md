@@ -1,11 +1,11 @@
 ---
 title: "The 30-Page Map"
 description: "Five years before the shot, this hunt started at a printer. A public-land, general-tag Montana mule deer story about homework, patience, and the biggest buck of my life."
-pubDate: 2026-11-15
+pubDate: 2026-12-13
 gear: ["Budget rifle + scope combo (~$500 total)", "Entry-level binoculars", "Camera + tripod for the whole hunt"]
 verdict: "Years of map homework put me 150 yards from the biggest buck of my life, public land, general tag. The rifle did its part like it always has. Preparation beats gear, every time."
 rating: 5
-draft: true
+draft: false
 ---
 
 <!-- AFFILIATE DISCLOSURE PLACEHOLDER: Some links on this page may become affiliate links. If you buy through them, I may earn a commission at no extra cost to you. It never changes a verdict. -->
@@ -48,7 +48,7 @@ Then came the part the pictures never show: a two-mile drag with darkness coming
 
 The mountain was paying attention, too. The drag pulled little tufts of hair loose the whole way out, and when we walked back through the next day, there was fresh coyote scat following our drag line, marker after marker, nearly all the way to camp. Something had walked our trail in the dark behind us, reading the story hair by hair. On any other night that is just biology. On Halloween night, in that fog, it felt like being followed.
 
-We spread the buck open over the side-by-side to cool in the night air and camped beside a bull elk who bellowed and crashed around in the dark for hours, absolutely certain our camp owed him an explanation.
+We spread the buck open over the side-by-side to cool in the night air and camped beside a black Angus bull who bellowed and crashed around in the dark for hours, absolutely certain our camp owed him an explanation.
 
 ## Twenty-five does
 
