@@ -4,6 +4,7 @@ description: "Five years before the shot, this hunt started at a printer. A publ
 pubDate: 2026-12-13
 gear: ["Budget rifle + scope combo (~$500 total)", "Entry-level binoculars", "Camera + tripod for the whole hunt"]
 verdict: "Years of map homework put me 150 yards from the biggest buck of my life, public land, general tag. The rifle did its part like it always has. Preparation beats gear, every time."
+verdictWord: "PREP WINS"
 rating: 5
 draft: false
 ---

@@ -4,6 +4,7 @@ description: "Archery season just ended, which makes right now the smartest time
 pubDate: 2026-09-29
 gear: ["Hoyt hunting bows"]
 verdict: "Buy your bow now — not next fall — and buy it for the backcountry, not the pro-shop bale. For hunting, durability and consistency beat counter-comfort, and that's why Hoyt is our pick."
+verdictWord: "BUY NOW"
 rating: 5
 draft: false
 ---

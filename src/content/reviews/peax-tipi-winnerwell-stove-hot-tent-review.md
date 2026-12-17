@@ -4,6 +4,7 @@ description: "I melted a KUIU tent, folded a stove pipe in half, and still won't
 pubDate: 2026-09-28
 gear: ["PEAX Solitude 4 Tipi (Dyneema)", "Winnerwell Fastfold Titanium Stove", "PEAX Solitude 4 Half Nest"]
 verdict: "The best backcountry shelter system I've ever run — an about-7-lb hot tent that turns miserable trips into good ones — but it's for people willing to learn, not a pop-and-go system."
+verdictWord: "WORTH IT"
 rating: 5
 draft: false
 ---

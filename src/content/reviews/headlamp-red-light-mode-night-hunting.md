@@ -4,6 +4,7 @@ description: "I've shined a bright red light directly into a coyote's face and h
 pubDate: 2026-09-29
 gear: ["PEAX headlamp (red and green modes)"]
 verdict: "A headlamp with a red mode isn't a nice-to-have — it's the difference between moving invisibly and announcing yourself to every animal on the mountain. We run PEAX lamps: red is proven, green is under test."
+verdictWord: "MUST HAVE"
 rating: 5
 draft: false
 ---
