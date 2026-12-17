@@ -1,12 +1,14 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import ParticleType from '../components/ParticleType.astro';
 ---
-<Layout title="You're in — Spiked Adrenaline" description="Signup confirmed. Field notes and gear verdicts are on the way.">
+<Layout title="You're in | Spiked Adrenaline" description="Signup confirmed. Field notes and gear verdicts are on the way.">
   <section class="wrap">
+    <ParticleType words={["YOU'RE IN"]} compact label="You're in" />
     <p class="eyebrow">Confirmed</p>
     <h1>You're on the list.</h1>
     <p class="lede">
-      Good call. Field tests and verdicts are headed your way — and your checklist is ready right now.
+      Good call. Field tests and verdicts are headed your way, and your checklist is ready right now.
     </p>
     <a href="/checklist/" class="btn">Open the checklist</a>
     <p class="lede"><a href="/reviews/">Or read the latest reviews &rarr;</a></p>

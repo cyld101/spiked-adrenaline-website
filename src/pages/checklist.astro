@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import EmailCTA from '../components/EmailCTA.astro';
 import TipJar from '../components/TipJar.astro';
+import ParticleType from '../components/ParticleType.astro';
 ---
 <Layout
   title="The Montana Backcountry Day-Pack Checklist — Spiked Adrenaline"
@@ -215,6 +216,8 @@ import TipJar from '../components/TipJar.astro';
       life.</strong> Everything else stays in the truck.
     </p>
 
+    <ParticleType words={['PACKED', "GO GET 'EM"]} trigger="event" eventName="sa:packed" overlay hint="Tap anywhere to close" label="Pack complete. Go get 'em." />
+
     <TipJar heading="This list is free. The testing isn't." />
     <EmailCTA />
   </section>
@@ -228,8 +231,12 @@ import TipJar from '../components/TipJar.astro';
   const total = document.getElementById('total');
   const bar = document.getElementById('bar');
   total.textContent = String(boxes.length);
+  let wasDone = boxes.length > 0 && boxes.every(b => !!saved[b.dataset.k]);
   function refresh() {
     const n = boxes.filter(b => b.checked).length;
+    const isDone = n === boxes.length && n > 0;
+    if (isDone && !wasDone) window.dispatchEvent(new Event('sa:packed'));
+    wasDone = isDone;
     count.textContent = String(n);
     bar.style.width = (boxes.length ? (n / boxes.length) * 100 : 0) + '%';
     if (n === boxes.length && n > 0) bar.classList.add('done'); else bar.classList.remove('done');

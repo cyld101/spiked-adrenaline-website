@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import EmailCTA from '../../components/EmailCTA.astro';
 import TipJar from '../../components/TipJar.astro';
+import ParticleType from '../../components/ParticleType.astro';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -25,6 +26,7 @@ const { Content } = await render(review);
     </p>
     <div class="panel verdict-box">
       <p class="eyebrow">The verdict</p>
+      {review.data.verdictWord && <ParticleType words={[review.data.verdictWord]} compact label={review.data.verdictWord} />}
       <p>{review.data.verdict}</p>
     </div>
     <div class="content">

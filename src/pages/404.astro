@@ -1,0 +1,22 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ParticleType from '../components/ParticleType.astro';
+---
+<Layout title="Off trail | Spiked Adrenaline" description="This page doesn't exist. Let's get you back on the trail.">
+  <section class="wrap">
+    <ParticleType words={['OFF TRAIL']} hint="Tap the letters. They find their way back. So will you." label="Off trail" />
+    <h1 class="sr-only">Page not found</h1>
+    <p class="lede">This page doesn't exist, or it moved. No shame in it, happens to the best of us out there.</p>
+    <div class="actions">
+      <a href="/reviews/" class="btn">Read the reviews</a>
+      <a href="/checklist/">Open the checklist &rarr;</a>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  section { margin-top: 3rem; text-align: center; }
+  .lede { color: var(--muted); max-width: 32rem; margin: 1.5rem auto 2rem; }
+  .actions { display: flex; gap: 1.25rem; justify-content: center; align-items: center; flex-wrap: wrap; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>

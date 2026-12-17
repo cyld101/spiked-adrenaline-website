@@ -10,6 +10,7 @@ const reviews = defineCollection({
     updatedDate: z.coerce.date().optional(),
     gear: z.array(z.string()).default([]),
     verdict: z.string(),
+    verdictWord: z.string().optional(),
     rating: z.number().min(1).max(5).optional(),
     draft: z.boolean().default(false),
   }),
