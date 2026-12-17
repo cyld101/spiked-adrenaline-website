@@ -19,7 +19,8 @@ I wanted to learn a piece of country. Really learn it, the way you can only lear
 
 Then I took an orange highlighter to it and marked every road. Every one. Because when every road glows orange, the empty places reveal themselves: the quiet pockets where no orange reaches, where nobody wanders without a reason. Four of those pockets earned a circle.
 
-<!-- TODO PHOTO: the 30-page taped map itself, lightly blurred so the country stays secret. Kane is shooting this. -->
+![The thirty-page map, printed and taped together, blurred so the country stays secret](/images/reviews/thirty-page-map-blurred.jpg)
+*Thirty pages, a roll of tape, and an orange highlighter. Blurred on purpose: the country stays secret.*
 
 That same season I paid for an e-scouting course and did the homework twice over: how to choose a glassing seat off paper alone, why you plan your mornings looking into north-facing slopes, how to budget miles against daylight. I built the whole hunt in my head before I had ever smelled the place.
 
@@ -37,7 +38,8 @@ So in the fall, we unfolded the old map together and picked two of the four circ
 
 The fog owned that first weekend, and the calendar made it stranger: it was Halloween. We drove up Friday in the dark, and Saturday morning the high circle was socked in so tight the mountain never even showed us its shape. So we spent the morning in the side-by-side, creeping through new country we could not see more than a hundred yards of, headlights swimming in the gray. The road wound through old burns, and the fog turned them into something out of a storybook you read with the lights on: black skeleton trees standing in white smoke, water beading on every dead branch, the whole forest holding its breath. Every step out of the machine landed wet and silent, quiet as a mouse. It was spooky country on a spooky day, and we grinned at each other about it more than once.
 
-<!-- TODO PHOTO: fog and burn teaser shots from that Halloween morning. Kane has these. -->
+![Bare, fire-killed trees disappearing into thick fog above dry grass](/images/reviews/halloween-fog-burn.jpg)
+*Halloween weekend. The fog owned it, and the mountain never showed itself.*
 
 Around noon we gave up on the fog ever lifting and dropped to the lower circle, walked an old closed road two miles in, turned up a draw, and the hunt was simply there waiting for us.
 
@@ -175,7 +177,7 @@ And the first upgrade coming out of this hunt? New glass. Maybe binoculars, mayb
 ![Packing the buck out: antlers strapped to the pack, hiking out through a dry draw toward the pines](/images/reviews/public-land-buck-packout.jpg)
 *Heavy packs, a long enough trail, and plenty of complaining about the weight. Worth every pound.*
 
-<!-- TODO PHOTO/VIDEO: film stills (standoff frame, shot clip, skull on pack), fog/burn teasers, blurred map photo. Kane is gathering these. Pack-out photo added 2026-12-17. -->
+<!-- TODO PHOTO/VIDEO: film stills (standoff frame, shot clip, skull on pack). Kane is gathering these. Pack-out, blurred map, and fog photos added 2026-12-17. -->
 
 ---
 
