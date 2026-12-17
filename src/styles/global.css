@@ -102,7 +102,7 @@ input[type='email']:focus {
   box-shadow: 0 0 0 3px var(--accent-dim);
 }
 
-/* ——— Article content polish ——— */
+/* --- Article content polish --- */
 .content :global(img), .content img {
   border-radius: 12px;
   border: 1px solid var(--border-soft);
@@ -140,7 +140,7 @@ hr {
   margin: 2.5rem 0;
 }
 
-/* Pulse underline utility — usable on any heading */
+/* Pulse underline utility: usable on any heading */
 .pulse-underline::after {
   content: '';
   display: block;

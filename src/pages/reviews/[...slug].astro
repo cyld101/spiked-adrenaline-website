@@ -16,7 +16,7 @@ export async function getStaticPaths() {
 const { review } = Astro.props;
 const { Content } = await render(review);
 ---
-<Layout title={`${review.data.title} — Spiked Adrenaline`} description={review.data.description} ogType="article">
+<Layout title={`${review.data.title} | Spiked Adrenaline`} description={review.data.description} ogType="article">
   <article class="wrap">
     <p class="eyebrow">Field test</p>
     <h1>{review.data.title}</h1>

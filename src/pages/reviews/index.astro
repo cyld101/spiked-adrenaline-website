@@ -6,7 +6,7 @@ const reviews = (await getCollection('reviews', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 <Layout
-  title="Gear Reviews — Spiked Adrenaline"
+  title="Gear Reviews | Spiked Adrenaline"
   description="Backcountry gear reviews from real Montana field testing: hot tents, stoves, boots, packs. Verdict-first, failures included."
 >
   <section class="wrap">

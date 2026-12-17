@@ -172,8 +172,8 @@ And the first upgrade coming out of this hunt? New glass. Maybe binoculars, mayb
 ![The buck: a heavy, hook-pointed public-land 4x4 mule deer](/images/reviews/public-land-buck-hero.jpg)
 *Years after the printer: a general-tag, public-land buck with a hook on every point.*
 
-![Packing the buck out: antlers strapped to the pack, walking up a dry draw toward the pines](/images/reviews/public-land-buck-packout.jpg)
-*The easy part, finally. Every step of the pack-out was uphill, and none of them felt like it.*
+![Packing the buck out: antlers strapped to the pack, hiking out through a dry draw toward the pines](/images/reviews/public-land-buck-packout.jpg)
+*Heavy packs, a long enough trail, and plenty of complaining about the weight. Worth every pound.*
 
 <!-- TODO PHOTO/VIDEO: film stills (standoff frame, shot clip, skull on pack), fog/burn teasers, blurred map photo. Kane is gathering these. Pack-out photo added 2026-12-17. -->
 
