@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import EmailCTA from '../components/EmailCTA.astro';
+import ParticleType from '../components/ParticleType.astro';
 import { getCollection } from 'astro:content';
 
 const reviews = (await getCollection('reviews', ({ data }) => !data.draft))
@@ -25,6 +26,8 @@ const reviews = (await getCollection('reviews', ({ data }) => !data.draft))
       </div>
     </div>
   </section>
+
+  <ParticleType />
 
   <section class="wrap">
     <h2>Latest reviews</h2>
